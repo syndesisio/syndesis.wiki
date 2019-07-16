@@ -20,7 +20,7 @@ Syndesis has reached minimum viable product and we now should focus on community
 - Postgresql DB
 
 ## Foster Community
-* Use the mailing list so it looks like a project that is alive and well (picked up by google search)
+* Use the [syndesis mailing list](https://groups.google.com/forum/#!forum/syndesis) so it looks like a project that is alive and well (picked up by google search)
 * Make sure plain IRC works (picked up by google search)
 * Component diagram
 * Report issues on GH
