@@ -2,13 +2,13 @@ Capturing ideas for Syndesis 2.0
 
 Syndesis has reached minimum viable product and we now should focus on community.
 
-Goals:
+## Goals:
 - Define boundaries around our communities: Camel/Camel-K, AtlasMap, Syndesis, OpenShift/Kubernetes. We have to create diagrams as to where is what.
 - Support deployment on plain vanilla Kubernetes (Graceful degradation of features that are missing)
 - Attract community by creating more reusable components. Our connector wizards are very dynamic and can maybe be reused/extended. Look at extension mechanism.
 
 
-What _is_ Syndesis and what components does it consume?
+## What _is_ Syndesis and what components does it consume?
 - Low code programming environment to build integrations (or maybe serverless containers)
 - Use Camel-K runtime engine
 - Docker based containers
@@ -18,3 +18,10 @@ What _is_ Syndesis and what components does it consume?
 - Running on OpenShift and deploying to OpenShift
 - Prometheus Metrics collection
 - Postgresql DB
+
+## Foster Community
+* Use the mailing list so it looks like a project that is alive and well (picked up by google search)
+* Make sure plain IRC works (picked up by google search)
+* Component diagram
+* Report issues on GH
+* 
