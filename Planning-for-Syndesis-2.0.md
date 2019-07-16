@@ -24,4 +24,7 @@ Syndesis has reached minimum viable product and we now should focus on community
 * Make sure plain IRC works (picked up by google search)
 * Component diagram
 * Report issues on GH
-* 
+* QuickStarts
+* Some Real World examples
+* Blogs, Presentations, Social Media to spread the word
+* Simple install procedure and/or demo site to try it out (or link to fuse-online for that)
