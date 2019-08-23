@@ -53,7 +53,7 @@ When the end of the install log looks like this, then you are good. There is som
 ```
 MEANS ALL OK..
 
-## To give someone else admin rights on your names
+## To give someone else admin rights on your namespace
 
 If you want other people to use your backend you will need to add them as admin to your namespace. In the openshift console, go to your project/namespace and Other Resources, then Role Binding and click on edit YAML for  admin duplicate this
 ```
