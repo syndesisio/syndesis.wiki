@@ -27,7 +27,7 @@ oc new-app syndesis \
     -p SAR_PROJECT=$(oc project -q)
 ```
 
-When the end of the install log looks like this, then you are good. There is some issues with k-native things no getting deployed bc I don't have admin rights
+When the end of the install log looks like this, then you are good. There is some issues with k-native things not getting deployed bc I don't have admin rights, but as long as you don't use camel-k this will work ok.
 
 ```
     error: roles.rbac.authorization.k8s.io "syndesis-knative-reader" not found
