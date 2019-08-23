@@ -38,7 +38,7 @@ man clean install
 ```
 in the connector project, then rebuild the `s2i` image
 ```
-syndesis build -m s2i -c -f -i
+tools/bin/syndesis build -m s2i -c -f -i
 ```
 and finally you will need to rebuild your integration (using the syndesis console)
 
