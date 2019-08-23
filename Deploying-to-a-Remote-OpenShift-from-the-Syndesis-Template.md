@@ -17,7 +17,7 @@ oc delete quota compute-resources object-counts
 # install Syndesis
 oc create -f https://raw.githubusercontent.com/syndesisio/syndesis/master/install/syndesis.yml
 oc create -f https://raw.githubusercontent.com/syndesisio/syndesis/master/install/support/serviceaccount-as-oauthclient-restricted.yml
-# if you are on a different cluster, you may need to update external 
+# if you are on a different cluster, you may need to update the external 
 # URL part (`b6ff.rh-idev.openshiftapps.com`) 
 oc new-app syndesis \
     -p ROUTE_HOSTNAME=syndesis-$(oc project -q).b6ff.rh-idev.openshiftapps.com \
