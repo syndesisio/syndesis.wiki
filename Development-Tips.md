@@ -2,9 +2,11 @@
 
 In this scenario you want to debug the runtime (a running integration). There are two ways to do this.
 
-## The Hard Way
+## The Hard Way: Attach a debugger to an integration pod
 
-Attach a debugger to an integration pod. Edit the ReplicationController of the Integration you want to debug
+### Start the pod in debug mode.
+
+Edit the ReplicationController of the Integration you want to debug
 ```
 oc edit rc <rc-integration-name>
 ```
@@ -20,6 +22,16 @@ and add the `JAVA_DEBUG` flag
           value: "true"
 ...
 ```
+You will need need to restart the integration pod, so that the pod starts with `JAVA_DEBUG=true`. 
+
+### Attach the debugger
+
+At this point you can use
+```
+oc port-forward <pod-name> 5005
+```
+and you can attach a debugger to localhost:5005 from you favorite IDE.
+
 To update code in a connector you will need to run
 ```
 man clean install
@@ -30,4 +42,7 @@ syndesis build -m s2i -c -f -i
 ```
 and finally you will need to rebuild your integration (using the syndesis console)
 
-## The Easy Way
+## The Easy Way: Start the integration java process on your local machine.
+
+### Export a running integration
+
