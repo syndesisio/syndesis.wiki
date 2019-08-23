@@ -14,7 +14,7 @@ oc create project $myproject
 # it must still be doing thing asynchronously)
 oc delete limits resource-limits
 oc delete quota compute-resources object-counts
-# install Syndesisio
+# install Syndesis
 oc create -f https://raw.githubusercontent.com/syndesisio/syndesis/master/install/syndesis.yml
 oc create -f https://raw.githubusercontent.com/syndesisio/syndesis/master/install/support/serviceaccount-as-oauthclient-restricted.yml
 oc new-app syndesis \
