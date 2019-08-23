@@ -52,3 +52,12 @@ When the end of the install log looks like this, then you are good. There is som
 --> Failed
 ```
 MEANS ALL OK..
+
+## To give someone else admin rights on your names
+
+If you want other people to use your backend you will need to add them as admin to your namespace. In the openshift console, go to your project/namespace and Other Resources, then Role Binding and click on edit YAML for  admin duplicate this
+```
+- apiGroup: rbac.authorization.k8s.io
+    kind: User
+    name: KurtStam
+```
