@@ -46,3 +46,14 @@ and finally you will need to rebuild your integration (using the syndesis consol
 
 ### Export a running integration
 
+In your syndesis git project use
+```
+tools/misc/extract_integration.sh <podname> <myproject>
+```
+where `podname` is the name of the running pod and `myproject` is a directory where it will export the project code. After extraction you can import this project into your IDE. You can start the process by running the `Application` class in the project. If your project need a connection to the SampleDB you can port-forward this to your localhost using
+```
+oc port-forward <db-pod-name> 5432
+```
+
+#### Updating code
+You can now simply change code in your connector project and your IDE will pick it up.
