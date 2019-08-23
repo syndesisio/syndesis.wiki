@@ -1,5 +1,3 @@
-# Debugging the Runtime
-
 In this scenario you want to debug the runtime (a running integration). There are two ways to do this.
 
 ## The Hard Way: Attach a debugger to an integration pod
