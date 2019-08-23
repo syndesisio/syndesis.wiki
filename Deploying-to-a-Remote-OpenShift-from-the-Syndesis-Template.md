@@ -26,3 +26,29 @@ oc new-app syndesis \
     -p OPENSHIFT_OAUTH_CLIENT_SECRET=$(oc sa get-token syndesis-oauth-client) \
     -p SAR_PROJECT=$(oc project -q)
 ```
+
+When the end of the install log looks like this, then you are good. There is some issues with k-native things no getting deployed bc I don't have admin rights
+
+```
+    error: roles.rbac.authorization.k8s.io "syndesis-knative-reader" not found
+    service "syndesis-dv" created
+    deploymentconfig.apps.openshift.io "syndesis-dv" created
+    service "todo" created
+    route.route.openshift.io "todo" created
+    imagestream.image.openshift.io "todo" created
+    buildconfig.build.openshift.io "todo" created
+    deploymentconfig.apps.openshift.io "todo" created
+    role.rbac.authorization.k8s.io "syndesis-editor" created
+    rolebinding.rbac.authorization.k8s.io "syndesis-server-editor" created
+    role.rbac.authorization.k8s.io "syndesis-viewer" created
+    rolebinding.rbac.authorization.k8s.io "syndesis-prometheus-viewer" created
+    serviceaccount "syndesis-prometheus" created
+    configmap "syndesis-prometheus-config" created
+    service "syndesis-prometheus" created
+    persistentvolumeclaim "syndesis-prometheus" created
+    deploymentconfig.apps.openshift.io "syndesis-prometheus" created
+    persistentvolumeclaim "syndesis-upgrade" created
+    template.template.openshift.io "syndesis-upgrade" created
+--> Failed
+```
+MEANS ALL OK..
