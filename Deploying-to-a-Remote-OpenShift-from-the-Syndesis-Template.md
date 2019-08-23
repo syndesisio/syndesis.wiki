@@ -55,7 +55,7 @@ MEANS ALL OK..
 
 ## To give someone else admin rights on your namespace
 
-If you want other people to use your backend you will need to add them as admin to your namespace. In the openshift console, go to your project/namespace and Other Resources, then Role Binding and click on edit YAML for  admin duplicate this
+If you want other people to use your backend you will need to add them as admin to your namespace. In the openshift console, go to your project/namespace and Other Resources, then Role Binding and click on edit YAML for  admin duplicate this and update it with the username you want to give access to
 ```
 - apiGroup: rbac.authorization.k8s.io
     kind: User
