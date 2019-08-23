@@ -9,7 +9,9 @@ export myproject=kurt
 ```
 oc login $mycluster --token=$mytoken
 oc create project $myproject
-#for some reason my new projects have some limits and quotas set on them so let's delete those (note that if you delete a project and recreate it it won't work, it must still be doing thing asynchronously)
+# for some reason my new projects have some limits and quotas set on them so let's delete
+# those (note that if you delete a project and recreate it it won't work, 
+# it must still be doing thing asynchronously)
 oc delete limits resource-limits
 oc delete quota compute-resources object-counts
 # install Syndesisio
