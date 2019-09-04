@@ -8,7 +8,7 @@ export myproject=kurt
 
 ```
 oc login $mycluster --token=$mytoken
-oc create project $myproject
+oc new-project $myproject
 # for some reason my new projects have some limits and quotas set on them so 
 # let's delete those (note that if you freshly delete a project and recreate 
 # it won't work, it must still be doing thing asynchronously)
