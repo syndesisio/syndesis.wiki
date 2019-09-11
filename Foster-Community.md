@@ -1,4 +1,5 @@
 ## Foster Community
+
 * Use the [syndesis mailing list](https://groups.google.com/forum/#!forum/syndesis) so it looks like a project that is alive and well (picked up by google search)
 * Make sure plain IRC works (picked up by google search)
 * Component diagram
@@ -6,6 +7,7 @@
 * QuickStarts
 * Some Real World examples - 'user success stories'
 * Blogs, Presentations, Social Media to spread the word
-* Simple install procedure and/or demo site to try it out (or link to fuse-online for that)
+* Simple install procedure and/or demo site to try it out
 * Publish the user doc on the community site.
 * Attract community by creating more reusable components. Our connector wizards are very dynamic and can maybe be reused/extended. Look at extension mechanism.
+* Remove dependencies on Fuse bits (use Camel instead)
