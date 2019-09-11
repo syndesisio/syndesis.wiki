@@ -3,7 +3,7 @@
 * Use the [syndesis mailing list](https://groups.google.com/forum/#!forum/syndesis) so it looks like a project that is alive and well (picked up by google search)
 * Make sure plain IRC works (picked up by google search)
 * Report issues on GH
-* QuickStarts
+* Increase efforts on [QuickStarts](https://github.com/syndesisio/syndesis-quickstarts) and RealWorld Screnarios
 * Some Real World examples - 'user success stories'
 * Blogs, Presentations, Social Media to spread the word
 * Simple install procedure and/or demo site to try it out: Have a standalone distribution for the design time [#6556](https://github.com/syndesisio/syndesis/issues/6556)
