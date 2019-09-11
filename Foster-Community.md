@@ -8,3 +8,4 @@
 * Blogs, Presentations, Social Media to spread the word
 * Simple install procedure and/or demo site to try it out (or link to fuse-online for that)
 * Publish the user doc on the community site.
+* Attract community by creating more reusable components. Our connector wizards are very dynamic and can maybe be reused/extended. Look at extension mechanism.
