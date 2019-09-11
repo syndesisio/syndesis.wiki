@@ -8,5 +8,6 @@
 - Running on OpenShift and deploying to OpenShift
 - Prometheus Metrics collection
 - Postgresql DB
+- Component diagram
 
 Define boundaries around our communities: Camel/Camel-K, AtlasMap, Syndesis, OpenShift/Kubernetes. We have to create diagrams as to where is what.
