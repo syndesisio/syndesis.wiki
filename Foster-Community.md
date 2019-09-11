@@ -1,0 +1,10 @@
+## Foster Community
+* Use the [syndesis mailing list](https://groups.google.com/forum/#!forum/syndesis) so it looks like a project that is alive and well (picked up by google search)
+* Make sure plain IRC works (picked up by google search)
+* Component diagram
+* Report issues on GH
+* QuickStarts
+* Some Real World examples - 'user success stories'
+* Blogs, Presentations, Social Media to spread the word
+* Simple install procedure and/or demo site to try it out (or link to fuse-online for that)
+* Publish the user doc on the community site.
