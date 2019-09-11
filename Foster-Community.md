@@ -2,7 +2,6 @@
 
 * Use the [syndesis mailing list](https://groups.google.com/forum/#!forum/syndesis) so it looks like a project that is alive and well (picked up by google search)
 * Make sure plain IRC works (picked up by google search)
-* Component diagram
 * Report issues on GH
 * QuickStarts
 * Some Real World examples - 'user success stories'
