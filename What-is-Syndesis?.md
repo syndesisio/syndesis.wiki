@@ -1,4 +1,5 @@
 ## What _is_ Syndesis and what components does it consume?
+- Define boundaries around our communities: Camel/Camel-K, AtlasMap, Syndesis, OpenShift/Kubernetes. We have to create diagrams as to where is what.
 - Low code programming environment to build integrations (or maybe serverless containers)
 - Use Camel-K runtime engine
 - Docker based containers
@@ -9,5 +10,3 @@
 - Prometheus Metrics collection
 - Postgresql DB
 - Component diagram
-
-Define boundaries around our communities: Camel/Camel-K, AtlasMap, Syndesis, OpenShift/Kubernetes. We have to create diagrams as to where is what.
