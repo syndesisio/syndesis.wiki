@@ -13,3 +13,4 @@
 * The Design Time could produce a Camel-K route definition 
 * Our runtime could be *just* the  (we should be able to remove our runtime source code) - this part would be maintained as part of the Apache Camel Project [Camel-K module](https://github.com/apache/camel-k)
 * Remove dependencies on Fuse bits (use Camel instead)
+* Regular releases of the Syndesis cmdline tool that can be used to install the Syndnesis Operator and thus everything. We seem to already have this: https://github.com/syndesisio/syndesis/releases and if it works ok, then lets document this
