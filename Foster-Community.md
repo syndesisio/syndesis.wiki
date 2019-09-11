@@ -23,3 +23,4 @@
 * Market ourselves as `Integration Lego`
 * Create Connector Builder from Camel Component - make it easier for people to create and contribute a Connector.
 * Target Dev SaaS thingies (Github)
+* Should Syndesis Releases numbers map to Camel Releases?
