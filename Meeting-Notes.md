@@ -12,7 +12,7 @@ Community: get direct feedback from users, create mindshare and project adoption
 
 **2. Identify what communication channels we should be using going forward so the community is included**
 
-Like all communities, no one likes to be excluded from conversations. We need to make sure to publish our notes, and make the project more self organized. Start a thread on the mailing list about a certain feature and see what the interest is. Open a GH issue, see who wants to help. Create a PR. 
+Like all communities, no one likes to be excluded from conversations. We need to make sure to publish our notes, and make the project more self organized. Start a thread on the mailing list about a certain feature and see what the interest is. Open a GH issue, see who wants to help. Create a PR.
 
 **3. Identify top 5 items we should address first and see who is interested in working on them and create GH Issues for them so we can discuss implementation there.**
 
