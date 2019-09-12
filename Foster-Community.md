@@ -24,3 +24,4 @@
 * Create Connector Builder from Camel Component - make it easier for people to create and contribute a Connector.
 * Target Dev SaaS thingies (Github)
 * Should Syndesis Releases numbers map to Camel Releases?
+* Syndesis should have Quarkus & GraalVM (optional) support, to find issues early and to hop on the Quarkus buzz
