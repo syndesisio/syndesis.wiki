@@ -21,7 +21,7 @@ Like all communities, no one likes to be excluded from conversations. We need to
               - a Standalone zip file of just the design time
               - by supporting deployment to Kubernetes
       c. Releases (with release notes) with syndesis cmdline and standalone zip 
-      d. 
+      d. Build with Community bits (not Fuse)
       e.
 
 
