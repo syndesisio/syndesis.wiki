@@ -22,7 +22,7 @@ Like all communities, no one likes to be excluded from conversations. We need to
               - by supporting deployment to Kubernetes
       c. Releases (with release notes) with syndesis cmdline and standalone zip 
       d. Build with Community bits (not Fuse)
-      e.
+      e. Vetted extensions on extension page in the UI 
 
 
 **********************************************************************************************
