@@ -17,7 +17,6 @@
   * Have release logs with new and noteworthy features
 * Relation with Other Communities
   * Leverage the Camel Community - no longer hide that we are using Camel
-* The Design Time could produce a Camel-K route definition 
   * Split into many Open Source communities [see also](https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F)
   * Should Syndesis Releases numbers map to Camel Releases?
 * Refactoring
@@ -26,6 +25,7 @@
   * Our runtime could be *just* the  (we should be able to remove our runtime source code) - this part would be maintained as part of the Apache Camel Project [Camel-K module](https://github.com/apache/camel-k)
   * Remove dependencies on Fuse bits (use Camel instead)
 * Further Features
+  * The Design Time could produce a Camel-K route definition 
   * Tie in with KNative
   * Run on Clouds Link
   * Create Connector Builder from Camel Component - make it easier for people to create and contribute a Connector.
