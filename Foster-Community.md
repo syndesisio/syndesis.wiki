@@ -1,14 +1,16 @@
-* Use the [syndesis mailing list](https://groups.google.com/forum/#!forum/syndesis) so it looks like a project that is alive and well (picked up by google search)
-* Make sure plain IRC works (picked up by google search) - we can discuss alternatives to IRC (align with Camel?)
-* Report issues on GH
-* Increase efforts on [QuickStarts](https://github.com/syndesisio/syndesis-quickstarts)
+* Use Public Channels for communication
+  * Use the [syndesis mailing list](https://groups.google.com/forum/#!forum/syndesis) so it looks like a project that is alive and well (picked up by google search)
+  * Make sure plain IRC works (picked up by google search) - we can discuss alternatives to IRC (align with Camel?)
+  * Report issues on GH
+* Improve learning curve
+  * Increase efforts on [QuickStarts](https://github.com/syndesisio/syndesis-quickstarts)
+  * Simple install procedure and/or demo site to try it out: Have a standalone distribution for the design time [#6556](https://github.com/syndesisio/syndesis/issues/6556)
+  * Publish the user doc on the community site.
+  * Attract community by creating more reusable components. Our connector wizards are very dynamic and can maybe be reused/extended. Look at extension mechanism.
 * Some Real World examples - 'user success stories'
 * Blogs, Presentations, Social Media to spread the word ("Open Source Marketing")
   * Twitter using RSS feeds to publish stuff?
   * Do we have more social media?
-* Simple install procedure and/or demo site to try it out: Have a standalone distribution for the design time [#6556](https://github.com/syndesisio/syndesis/issues/6556)
-* Publish the user doc on the community site.
-* Attract community by creating more reusable components. Our connector wizards are very dynamic and can maybe be reused/extended. Look at extension mechanism.
 * Leverage the Camel Community - no longer hide that we are using Camel
 * Support `view source` feature in the UI
 * Different Modality (Arch View, Dev View)
