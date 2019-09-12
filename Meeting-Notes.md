@@ -1,6 +1,6 @@
 
 **********************************************************************************************
-Meeting Sept 12 - 2019
+# Meeting Sept 12 - 2019
 
 We have a (random) list of rough ideas collected here: https://github.com/syndesisio/syndesis/wiki/Planning-for-Syndesis-2.0, I’m hoping this list gets more organized as we move forward. 
 
