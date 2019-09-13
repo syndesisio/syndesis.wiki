@@ -17,8 +17,8 @@ Like all communities, no one likes to be excluded from conversations. We need to
 
 Agreed solutions
 * Replicate what's used on Camel: Gitter. 
-* Mailing list: [Syndesisio Google Group](https://groups.google.com/forum/#!forum/syndesis) (replace with Syndesis logo)
-* [StackOverFlow](https://stackoverflow.com/questions/tagged/syndesis): let's try replaying questions we have internally so other people can benefit
+* Mailing list: [Syndesisio Google Group](https://groups.google.com/forum/#!forum/syndesis) (replace with Syndesis logo - looks like this is RH organization group, so we prob need to move it)
+* [StackOverFlow](https://stackoverflow.com/questions/tagged/syndesis): let's try replaying questions we have internally so other people can benefit and so Google starts picking it up.
 
 
 **3. Identify top 5 items we should address first and see who is interested in working on them and create GH Issues for them so we can discuss implementation there.**
