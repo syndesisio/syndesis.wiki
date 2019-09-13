@@ -31,7 +31,7 @@ Agreed solutions
 * d. Releases (with release notes) with syndesis cmdline and standalone zip 
 * e. Vetted extensions on extension page in the UI (with user rating?)
 
-**4. Proposal on how to govern Syndesis project**
+**4. Proposal on how to [govern [Syndesis project](https://github.com/syndesisio/syndesis/wiki/Syndesis-Community-Processes)**
 
 **5. Blogs, Revamp Website, do talks**
 * a. Which conference should we target?
