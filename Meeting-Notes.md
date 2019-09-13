@@ -23,11 +23,12 @@ StackOverFlow: let's try replaying questions we have internally so other people 
 **3. Identify top 5 items we should address first and see who is interested in working on them and create GH Issues for them so we can discuss implementation there.**
 
       a. We need to make it easier for people to try out Syndesis by adding
-              - a Standalone zip file of just the design time
-              - by supporting deployment to Kubernetes
-      b. We desperately need some diagrams and definitions on what Syndesis is (https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
-      c. Releases (with release notes) with syndesis cmdline and standalone zip 
-      d. Build with Community bits (not Fuse)
+              - a Standalone zip file of just the design time (https://github.com/syndesisio/syndesis/issues/6556)
+              - by supporting deployment to Kubernetes (https://github.com/syndesisio/syndesis/issues/6200)
+      b. Build with Community bits (not Fuse): check if 2.24.2 has all components 
+      c. We desperately need some diagrams and definitions on what Syndesis is (https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
+      d. Releases (with release notes) with syndesis cmdline and standalone zip 
+     
       e. Vetted extensions on extension page in the UI (with user rating?)
 
 
