@@ -33,13 +33,13 @@ Like all communities, no one likes to be excluded from conversations. We need to
 **4. Proposal on how to govern Syndesis project**
 
 **5. Blogs, Revamp Website, do talks**
-      a. Which conference should we target?
-      b. Do local events - reach out internal and external
-      c. Blogs
-      d. Develop Content: QuickStart and Real World Scenario
-      e. Developer Handbook maybe stale
-      f. Adopt Camel Website Infrastructure for the website?
-      g. Publish Syndesis Docs on Syndesis
+* a. Which conference should we target?
+* b. Do local events - reach out internal and external
+* c. Blogs
+* d. Develop Content: QuickStart and Real World Scenario
+* e. Developer Handbook maybe stale
+* f. Adopt Camel Website Infrastructure for the website?
+* g. Publish Syndesis Docs on Syndesis
 
 **6. Open a GH and add it behind the tasks above**
 
