@@ -26,7 +26,7 @@ Like all communities, no one likes to be excluded from conversations. We need to
               - a Standalone zip file of just the design time [#6556](https://github.com/syndesisio/syndesis/issues/6556)
               - by supporting deployment to Kubernetes [6200](https://github.com/syndesisio/syndesis/issues/6200)
 * b. Build with Community bits (not Fuse): check if 2.24.2 has all components 
-* c. We desperately need some diagrams and definitions on what Syndesis is (https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
+* c. We desperately need some diagrams and definitions on [what Syndesis is] (https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
 * d. Releases (with release notes) with syndesis cmdline and standalone zip 
 * e. Vetted extensions on extension page in the UI (with user rating?)
 
