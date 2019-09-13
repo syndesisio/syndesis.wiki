@@ -27,22 +27,17 @@ Agreed solutions
               1. adding a Standalone zip file of just the design time [#6556](https://github.com/syndesisio/syndesis/issues/6556) and 
               2. by supporting deployment to Kubernetes [#6200](https://github.com/syndesisio/syndesis/issues/6200)
 * b. Build with Community bits (not Fuse): check if 2.24.2 has all components 
-* c. We desperately need some diagrams and definitions on [what Syndesis is](https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
-* d. Releases (with release notes) with syndesis cmdline and standalone zip 
-* e. Vetted extensions on extension page in the UI (with user rating?)
+* c. Proposal on how to [govern Syndesis project](https://github.com/syndesisio/syndesis/wiki/Syndesis-Community-Processes)
+* d. Start spreading the word: Blogs, Revamp Website, do talks [#6594](https://github.com/syndesisio/syndesis/issues/6594)
+* e. We desperately need some diagrams and definitions on [what Syndesis is](https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
 
-**4. Proposal on how to [govern Syndesis project](https://github.com/syndesisio/syndesis/wiki/Syndesis-Community-Processes)**
+Next 
+* f. Releases (with release notes) with syndesis cmdline and standalone zip 
+* g. Vetted extensions on extension page in the UI (with user rating?)
 
-**5. Blogs, Revamp Website, do talks**
-* a. Which conference should we target?
-* b. Do local events - reach out internal and external
-* c. Blogs
-* d. Develop Content: QuickStart and Real World Scenario
-* e. Developer Handbook maybe stale
-* f. Adopt Camel Website Infrastructure for the website?
-* g. Publish Syndesis Docs on Syndesis
 
-**6. Open a GH and add it behind the tasks above**
+
+**4. Open a GH and add it behind the tasks above**
 
 **********************************************************************************************
 
