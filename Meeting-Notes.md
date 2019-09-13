@@ -9,7 +9,7 @@ Agenda:
 **1. Go over high level goals why we want more Project presence (time box 10 min)**
 
 Community: get direct feedback from users, create mindshare and project adoption. Attract Developers, make it as easy as possible try. Less steep learning curve to start developing on it.
-Be good citizens ourselves contributing back to upstream projects. Have our voices heard in those projects (Camel).
+Be good citizens ourselves contributing back to upstream projects. Have our voices heard in those projects (Camel, not use the Camel-Fuse Branch).
 
 **2. Identify what communication channels we should be using going forward so the community is included**
 
