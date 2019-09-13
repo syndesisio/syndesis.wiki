@@ -2,13 +2,13 @@
 **********************************************************************************************
 # Meeting Sept 13 - 2019
 
-We have a (random) list of rough ideas collected here: https://github.com/syndesisio/syndesis/wiki/Planning-for-Syndesis-2.0, I’m hoping this list gets more organized as we move forward. Attract Developers, make it as easy as possible try.
+We have a (random) list of rough ideas collected here: https://github.com/syndesisio/syndesis/wiki/Planning-for-Syndesis-2.0, I’m hoping this list gets more organized as we move forward. 
 
 Agenda:
 
 **1. Go over high level goals why we want more Project presence (time box 10 min)**
 
-Community: get direct feedback from users, create mindshare and project adoption.
+Community: get direct feedback from users, create mindshare and project adoption. Attract Developers, make it as easy as possible try. Less steep learning curve to start developing on it.
 
 **2. Identify what communication channels we should be using going forward so the community is included**
 
