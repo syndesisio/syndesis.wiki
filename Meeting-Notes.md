@@ -28,7 +28,6 @@ StackOverFlow: let's try replaying questions we have internally so other people 
       b. Build with Community bits (not Fuse): check if 2.24.2 has all components 
       c. We desperately need some diagrams and definitions on what Syndesis is (https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
       d. Releases (with release notes) with syndesis cmdline and standalone zip 
-     
       e. Vetted extensions on extension page in the UI (with user rating?)
 
 
