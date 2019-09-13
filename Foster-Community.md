@@ -11,6 +11,7 @@
   * Market ourselves as `Integration Lego`
   * Attract community by creating more reusable components. Our connector wizards are very dynamic and can maybe be reused/extended. Look at extension mechanism.
   * Blogs, Presentations, Social Media to spread the word ("Open Source Marketing")
+    * Official Blog Syndesis, not really used. Does it make sense?
     * Twitter using RSS feeds to publish stuff?
     * Do we have more social media?
   * Some Real World examples - 'user success stories'
