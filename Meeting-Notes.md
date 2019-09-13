@@ -30,9 +30,9 @@ Like all communities, no one likes to be excluded from conversations. We need to
       d. Releases (with release notes) with syndesis cmdline and standalone zip 
       e. Vetted extensions on extension page in the UI (with user rating?)
 
-**4. Proposal on how to govern Syndesis project
+**4. Proposal on how to govern Syndesis project**
 
-**5. Blogs, Revamp Website, do talks
+**5. Blogs, Revamp Website, do talks**
       a. Which conference should we target?
       b. Do local events - reach out internal and external
       c. Blogs
@@ -41,7 +41,7 @@ Like all communities, no one likes to be excluded from conversations. We need to
       f. Adopt Camel Website Infrastructure for the website?
       g. Publish Syndesis Docs on Syndesis
 
-**6. Open a GH and add it behind the tasks above
+**6. Open a GH and add it behind the tasks above**
 
 **********************************************************************************************
 
