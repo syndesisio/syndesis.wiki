@@ -27,7 +27,7 @@ Agreed solutions
               1. adding a Standalone zip file of just the design time [#6556](https://github.com/syndesisio/syndesis/issues/6556) and 
               2. by supporting deployment to Kubernetes [#6200](https://github.com/syndesisio/syndesis/issues/6200)
 * b. Build with Community bits (not Fuse): check if 2.24.2 has all components 
-* c. Proposal on how to [govern Syndesis project](https://github.com/syndesisio/syndesis/wiki/Syndesis-Community-Processes)
+* c. Proposal on how to [govern Syndesis project](https://github.com/syndesisio/syndesis/wiki/Syndesis-Community-Processes) #6598
 * d. Start spreading the word: Blogs, Revamp Website, do talks [#6594](https://github.com/syndesisio/syndesis/issues/6594)
 * e. We desperately need some diagrams and definitions on [what Syndesis is](https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
 
