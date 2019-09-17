@@ -33,7 +33,7 @@ PSB is recommended to have an odd number of members (to prevent ties in voting s
 
 ### How to join
 
-Existing PSB members may vote on new members. Nominees must receive a majority vote from existing members to be added to the PSB. Any [[List of Members | member]] of the community can nominate a person for the PSB.
+Existing PSB members may vote on new members. Nominees must receive a majority vote from existing members to be added to the PSB. Any [[member | List of Members]] of the community can nominate a person for the PSB.
 
 ### How to resign
 
