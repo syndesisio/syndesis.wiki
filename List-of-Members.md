@@ -11,4 +11,5 @@ This list help quickly locate active members of the community that may not be li
 This list is listed in reverse alphabetical order. (Or should it be random?)
 
  * [María Arias de Reyna](https://github.com/Delawen/)
+ * [Paul Richardson](https://github.com/phantomjinx/)
  * [Rachel Yordán McGeever](https://github.com/kahboom/)
