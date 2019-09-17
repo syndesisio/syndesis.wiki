@@ -1,0 +1,11 @@
+# Who is listed here
+
+Any developer, user or stakeholder that participates in the community and wants to be listed as such can write their name here. 
+
+# Why this list
+
+This list help quickly locate active members of the community that may not be listed on other channels (like the list of contributors on Github).
+
+# Members of the Community
+
+ * [María Arias de Reyna](https://github.com/Delawen/)
