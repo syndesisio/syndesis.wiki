@@ -9,3 +9,4 @@
   * We need open voting major versioning and release schedules.
   * We need open guidelines for developers (who decides styling and checklist rules).
   * Who is going to decide this? How to get voting status.
+  * [Proposal Draft Project Steering Board](Project Steering Board)
