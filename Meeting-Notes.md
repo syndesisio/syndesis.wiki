@@ -29,7 +29,7 @@ Agreed solutions
 * b. Build with Community bits (not Fuse): check if 2.24.2 has all components 
 * c. Proposal on how to [govern Syndesis project](https://github.com/syndesisio/syndesis/wiki/Syndesis-Community-Processes) #6598
 * d. Start spreading the word: Blogs, Revamp Website, do talks [#6594](https://github.com/syndesisio/syndesis/issues/6594)
-* e. We desperately need some diagrams and definitions on [what Syndesis is](https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
+* e. We desperately need some [diagrams](https://syndesis.io/docs/backend_architecture/) and definitions on [what Syndesis is](https://github.com/syndesisio/syndesis/wiki/What-is-Syndesis%3F) - add to wiki
 
 Next 
 * f. Releases (with release notes) with syndesis cmdline and standalone zip 
