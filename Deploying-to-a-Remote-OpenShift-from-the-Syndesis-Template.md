@@ -4,6 +4,7 @@ When you're lucky enough to have access to a managed OpenShift cluster then you 
 export mycluster=https://api.rh-idev.openshift.com
 export mytoken=Grab it from the cmdline tools page: https://console.rh-idev.openshift.com/console/command-line
 export myproject=kurt
+export syndesis_version=latest # replace here with the version you want to install
 ```
 
 ```
@@ -14,44 +15,22 @@ oc new-project $myproject
 # it won't work, it must still be doing thing asynchronously)
 oc delete limits resource-limits
 oc delete quota compute-resources object-counts
+# get the syndesis binary
+docker run --rm --entrypoint cat syndesis/syndesis-operator:$syndesis_version  /usr/local/bin/operator > operator
+chmod +x operator
+# get the configuration file
+docker run --rm --entrypoint cat syndesis/syndesis-operator:$syndesis_version  /conf/config.yaml > config.yaml
 # install Syndesis
-oc create -f https://raw.githubusercontent.com/syndesisio/syndesis/master/install/syndesis.yml
-oc create -f https://raw.githubusercontent.com/syndesisio/syndesis/master/install/support/serviceaccount-as-oauthclient-restricted.yml
-# if you are on a different cluster, you may need to update the external 
-# URL part (`b6ff.rh-idev.openshiftapps.com`) 
-oc new-app syndesis \
-    -p ROUTE_HOSTNAME=syndesis-$(oc project -q).b6ff.rh-idev.openshiftapps.com \
-    -p OPENSHIFT_MASTER=$(oc whoami --show-server) \
-    -p OPENSHIFT_PROJECT=$(oc project -q) \
-    -p OPENSHIFT_OAUTH_CLIENT_SECRET=$(oc sa get-token syndesis-oauth-client) \
-    -p SAR_PROJECT=$(oc project -q)
+./operator --operator-config=config.yaml
 ```
-
-When the end of the install log looks like this, then you are good. There is some issues with k-native things not getting deployed bc I don't have admin rights, but as long as you don't use camel-k this will work ok.
+The binary will now install the syndesis components. The output should look something like
 
 ```
-    error: roles.rbac.authorization.k8s.io "syndesis-knative-reader" not found
-    service "syndesis-dv" created
-    deploymentconfig.apps.openshift.io "syndesis-dv" created
-    service "todo" created
-    route.route.openshift.io "todo" created
-    imagestream.image.openshift.io "todo" created
-    buildconfig.build.openshift.io "todo" created
-    deploymentconfig.apps.openshift.io "todo" created
-    role.rbac.authorization.k8s.io "syndesis-editor" created
-    rolebinding.rbac.authorization.k8s.io "syndesis-server-editor" created
-    role.rbac.authorization.k8s.io "syndesis-viewer" created
-    rolebinding.rbac.authorization.k8s.io "syndesis-prometheus-viewer" created
-    serviceaccount "syndesis-prometheus" created
-    configmap "syndesis-prometheus-config" created
-    service "syndesis-prometheus" created
-    persistentvolumeclaim "syndesis-prometheus" created
-    deploymentconfig.apps.openshift.io "syndesis-prometheus" created
-    persistentvolumeclaim "syndesis-upgrade" created
-    template.template.openshift.io "syndesis-upgrade" created
---> Failed
+serviceaccount syndesis-oauth-client was installed successfully
+syndesis route was installed successfully
+addon todo enabled
+syndesis was installed successfully
 ```
-MEANS ALL OK..
 
 ## To give someone else admin rights on your namespace
 
