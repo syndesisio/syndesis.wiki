@@ -16,12 +16,12 @@ oc new-project $myproject
 oc delete limits resource-limits
 oc delete quota compute-resources object-counts
 # get the syndesis binary
-docker run --rm --entrypoint cat syndesis/syndesis-operator:$syndesis_version  /usr/local/bin/operator > operator
-chmod +x operator
+docker run --rm --entrypoint cat syndesis/syndesis-operator:$syndesis_version  /usr/local/bin/syndesis-operator > syndesis-operator
+chmod +x syndesis-operator
 # get the configuration file
 docker run --rm --entrypoint cat syndesis/syndesis-operator:$syndesis_version  /conf/config.yaml > config.yaml
 # install Syndesis
-./operator --operator-config=config.yaml
+./syndesis-operator --operator-config=config.yaml
 ```
 The binary will now install the syndesis components. The output should look something like
 
