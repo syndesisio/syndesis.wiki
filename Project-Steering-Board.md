@@ -53,6 +53,8 @@ There are four possible votes:
  * *+0* I agree with the decision but can't become involve on its implementation
  * *-0* I neither agree nor disagree with the decision, but don't want to block it
  * *-1* Veto this decision
+
+A motion is passed when the sum of all votes is equal or greater than zero.
  
 ### Veto
 
