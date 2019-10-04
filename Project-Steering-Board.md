@@ -21,7 +21,7 @@ The PSB will vote and decide major changes in the project. Including, but not re
 
 ## Meetings
 
-The members of the PSB will meet on-line on a public channel once every two months. All members of the community are invited to this meeting, although they will not have voting rights. Voting results will be open for the Community. 
+The members of the PSB will meet on-line on a public channel on the frequency they decide. All members of the community are invited to this meeting, although they will not have voting rights. Voting results will be open for the Community. 
 
 Time, date and channel for the meeting will be decided by the PSB themself.
 
