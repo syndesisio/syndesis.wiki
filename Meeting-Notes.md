@@ -6,16 +6,21 @@ Agenda:
 
 **2. Capture quick status progress**
 
+ * Nominations for PSB open for one week. 
+     - Action: María to send some emails through the mailing list for this.
+  - Action: María to create Gitter.
+
 **3. Fuse vs Camel bits**
 
 I think we agree that we should be consuming Camel bits rather than Fuse bits. However it seems that this may not be that easy for the 2.x branch. Camel-K requires 3.x which is what we are targeting anyway, so maybe it makes sense to wait with the Fuse -> Camel switch till we can go Camel-K.
+ 
+ * Christoph started experimenting with this.
+ - Action: Continue experimenting with latest Camel upstream
+    - Action: Create fork for Camel 3?
 
 **4. Outreach**
 
 FOSDEM, blog?, twitter, more quickstarts?, quickstarts for developers?
-
-**5. ..**
-
 
 **********************************************************************************************
 # Meeting Sept 13 - 2019
