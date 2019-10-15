@@ -16,7 +16,7 @@ I think we agree that we should be consuming Camel bits rather than Fuse bits. H
  
  * Christoph started experimenting with this.
  * Action: Continue experimenting with latest Camel upstream.
-    - Wait for Camel-K "1" (depends on Camel 3) to be available <- versions for Camel K are not aligned with versions of Camel.
+    - Wait for Camel-K "1" (depends on Camel 3) to be available <- versions for Camel K are not aligned with versions of Camel. It looks like the wait won't be long and we could using the Release Candidates right now, which would allow us to provide some feedback.
     - Separate Upstream and Downstream into two separated repositories
          - Discuss on mailing list how to do it.
 
