@@ -10,7 +10,11 @@ Agenda:
 
 I think we agree that we should be consuming Camel bits rather than Fuse bits. However it seems that this may not be that easy for the 2.x branch. Camel-K requires 3.x which is what we are targeting anyway, so maybe it makes sense to wait with the Fuse -> Camel switch till we can go Camel-K.
 
-**4. ..**
+**4. Outreach**
+
+FOSDEM, blog?, twitter, more quickstarts?, quickstarts for developers?
+
+**5. ..**
 
 
 **********************************************************************************************
