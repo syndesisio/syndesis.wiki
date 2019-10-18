@@ -12,6 +12,6 @@ This list is listed in reverse alphabetical order. (Or should it be random?)
 
  * [María Arias de Reyna](https://github.com/Delawen/)
  * [Paul Richardson](https://github.com/phantomjinx/)
- * [Rachel Yordán McGeever](https://github.com/kahboom/)
+ * [Rachel McGeever](https://github.com/kahboom/)
  * [Kurt T Stam](https://github.com/kurtstam/)
  * [Christoph Deppisch](https://github.com/christophd/)
