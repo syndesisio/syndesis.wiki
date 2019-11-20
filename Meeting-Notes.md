@@ -13,12 +13,12 @@ Updates:
 Roadmap
 
 * 1. Building Community
-    *         a. Syndesis Standalone #6556 (5) 
-    *         b. Switch runtime to CamelK  (8) 
-    *         c. Run with Community bits (8) - this includes forking Syndesis to joss-fuse and helping set up build infrastructure for that.
+    * a. Syndesis Standalone #6556 (5) 
+    * b. Switch runtime to CamelK  (8) 
+    * c. Run with Community bits (8) - this includes forking Syndesis to joss-fuse and helping set up build infrastructure for that.
 
 * 2. Resolving TechDebt
-    *     a. Replacing JSONDB by a relational DB (8) 
+    * a. Replacing JSONDB by a relational DB (8) 
 
 
 
