@@ -1,3 +1,17 @@
+# Meeting Nov 20 - 2019
+
+Agenda:
+
+Approval of from RH regarding time estimates for the RH team to spend on community work. 
+
+Updates:
+- Work progressing on Standalone (Kurt)
+- Work progressing on Camel-3 (Paul, Christof, Maria)
+- QS on conditional flows (Christof)
+- Fork of Syndesis for the product in the jboss-fuse repo, so Syndesis is community. (Zoran)
+
+Roadmap
+
 # Meeting Oct 15 - 2019
 
 Agenda:
