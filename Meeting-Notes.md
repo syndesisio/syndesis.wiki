@@ -10,6 +10,7 @@ Updates:
 - QS on conditional flows (Christof)
 - Fork of Syndesis for the product in the jboss-fuse repo, so Syndesis is community. (Zoran)
 - [Project Steering Board](Project-Steering-Board) was formed
+- Incorporation of Data Virtualization (DV) code in the Syndesis Repository
 
 Roadmap
 
