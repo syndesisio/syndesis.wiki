@@ -9,6 +9,7 @@ Updates:
 - Work progressing on Camel-3 (Paul, Christof, Maria)
 - QS on conditional flows (Christof)
 - Fork of Syndesis for the product in the jboss-fuse repo, so Syndesis is community. (Zoran)
+- [Project Steering Board] was formed
 
 Roadmap
 
