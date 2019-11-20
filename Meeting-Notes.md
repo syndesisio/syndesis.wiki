@@ -1,13 +1,15 @@
 # Meeting Nov 20 - 2019
 
+Attn: Barry LaFond, Christoph Deppisch, Kurt Stam, Maria Dominguez, Paul Richardson, Zoran Regvart
+
 Agenda:
 
 Approval of from RH regarding time estimates for the RH team to spend on community work. 
 
 Updates:
 - Work progressing on Standalone (Kurt)
-- Work progressing on Camel-3 (Paul, Christof, Maria)
-- QS on conditional flows (Christof)
+- Work progressing on Camel-3 (Paul, Christoph, Maria)
+- QS on conditional flows (Christoph)
 - Fork of Syndesis for the product in the jboss-fuse repo, so Syndesis is community. (Zoran)
 - [Project Steering Board](Project-Steering-Board) was formed
 - Incorporation of Data Virtualization (DV) code in the Syndesis Repository
