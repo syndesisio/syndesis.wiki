@@ -8,11 +8,11 @@ It is important to note that the PSB is not a legal entity.
 
 ## Current Members
 
+* [Barry LaFond](https://github.com/blafond) 
+* [Kurt T Stam](https://github.com/KurtStam)
 * [María Arias de Reyna](https://github.com/Delawen)
-* [Kurt](https://github.com/KurtStam)
-* [Barry](https://github.com/blafond) 
-* [Paul](https://github.com/phantomjinx) 
-* [Rachel](https://github.com/kahboom)
+* [Paul Richardson](https://github.com/phantomjinx) 
+* [Rachel Yordán McGeever](https://github.com/kahboom)
 
 
 ## Responsibilities
