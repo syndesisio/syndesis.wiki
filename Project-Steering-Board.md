@@ -1,6 +1,3 @@
-This is a proposed **DRAFT**.
-
-
 # What is the Project Steering Board
 
 The Project Steering Board (PSB) is responsible for deciding the direction in which Syndesis evolves in order to ensure sustainability of the project. 
@@ -8,6 +5,15 @@ The Project Steering Board (PSB) is responsible for deciding the direction in wh
 Syndesis PSB is a steering group, a not a management group. This means that the PSB’s job is to decide about guidelines, schedules and major changes. The implementation of those decisions are done by community members.
 
 It is important to note that the PSB is not a legal entity. 
+
+## Current Members
+
+* [María Arias de Reyna](https://github.com/Delawen)
+* [Kurt](https://github.com/KurtStam)
+* [Barry](https://github.com/blafond) 
+* [Paul](https://github.com/phantomjinx) 
+* [Rachel](https://github.com/kahboom)
+
 
 ## Responsibilities
 
