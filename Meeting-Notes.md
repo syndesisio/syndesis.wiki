@@ -20,6 +20,8 @@ Roadmap
 * 2. Resolving TechDebt
     * a. Replacing JSONDB by a relational DB (8) 
 
+* 3. Integrating DV codebase into repository
+    * a. Driven by DV team in collaboration with syndesis (so when DV are ready!)
 
 
 # Meeting Oct 15 - 2019
