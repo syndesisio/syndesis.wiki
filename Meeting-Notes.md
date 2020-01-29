@@ -1,3 +1,31 @@
+# Meeting Jan 29 2020
+Attn: Christoph Deppisch, Paul Richardson, Rachel McGeever, María Arias de Reyna, Stan Lewis, Tomohisa Igarashi, Zoran Regvart, Luca Burgalozzi
+
+ * Which version of OpenShift/Minishift should we target to? 
+
+OpenShift 4 has Operator Hub which is useful for us. But then we deviate even more from being able to run this on vanilla Kubernetes. According to Zoran, Kurt is working on working over non-kubernetes environment like docker-compose and then rely on camel-k to run the integrations. This is a separation of the creation and running of the integrations.
+
+ * Releases & Roadmap
+
+ We used to release quite often, but we have changed the frequency. There are some issues blocking releases like https://github.com/syndesisio/syndesis/issues/6997
+ Zoran can volunteer on working on this issue. After this issue on installations, we can release 1.9.0.
+ 
+ We will work on a roadmap on the mailing list.
+ 
+ * Camel 3
+
+ There is a branch that has camel 3 and compiles but tests fails. Zoran is rebasing from time to time. We are going to work and coordinate to fix the failing tests in order to merge with master.
+ 
+ As Luca points, we should target sooner or later camel-k and replace all not camel-k on Syndesis. For that we have to support extensions, which we are not prepared to do yet.
+   
+ * Building process
+
+Tests are flaky tests because we do a lot of integration tests, which are usually less stable.
+
+On Circle CI we are on a FOSS program which is cheap and gives five threads. We have 34 things to run on those threads per PR which takes around 45 minutes. We can try to lower the number of jobs to run per PR. Also there are some tests that can be deferred to some nightly build. We also have cross-PR between branches. 
+
+Low hanging fruit: increment Circle CI threads. Using Red Hat resources may not be good for attracting non-RH developers as they won't have access to everything.
+
 # Meeting Nov 20 - 2019
 
 Attn: Barry LaFond, Christoph Deppisch, Kurt Stam, Maria Dominguez, Paul Richardson, Zoran Regvart
