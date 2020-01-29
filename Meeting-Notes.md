@@ -3,20 +3,20 @@ Attn: Christoph Deppisch, Paul Richardson, Rachel McGeever, María Arias de Reyn
 
  * Which version of OpenShift/Minishift should we target to? 
 
-OpenShift 4 has Operator Hub which is useful for us. But then we deviate even more from being able to run this on vanilla Kubernetes. According to Zoran, Kurt is working on working over non-kubernetes environment like docker-compose and then rely on camel-k to run the integrations. This is a separation of the creation and running of the integrations.
+OpenShift 4 has Operator Hub which is useful for us. But then we deviate even more from being able to run this on vanilla Kubernetes. According to Zoran, Kurt is working on running over non-kubernetes environment like docker-compose and then rely on camel-k to run the integrations. This is a separation of the creation and running of the integrations which right now is coupled.
 
  * Releases & Roadmap
 
- We used to release quite often, but we have changed the frequency. There are some issues blocking releases like https://github.com/syndesisio/syndesis/issues/6997
- Zoran can volunteer on working on this issue. After this issue on installations, we can release 1.9.0.
+We used to release quite often, but we have changed the frequency. There are some issues blocking releases like https://github.com/syndesisio/syndesis/issues/6997
+ Zoran volunteers on working on this issue. After fixing this issue on installations, we can release 1.9.0.
  
- We will work on a roadmap on the mailing list.
+We will work on a roadmap on the mailing list.
  
  * Camel 3
 
- There is a branch that has camel 3 and compiles but tests fails. Zoran is rebasing from time to time. We are going to work and coordinate to fix the failing tests in order to merge with master.
+There is a branch that has camel 3 and compiles but tests fails. Zoran is rebasing from time to time. We are going to work and coordinate to fix the failing tests in order to merge with master.
  
- As Luca points, we should target sooner or later camel-k and replace all not camel-k on Syndesis. For that we have to support extensions, which we are not prepared to do yet.
+As Luca points, we should target sooner or later camel-k and replace all not camel-k on Syndesis. For that we have to support extensions, which we are not prepared to do yet.
    
  * Building process
 
