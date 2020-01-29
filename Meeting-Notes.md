@@ -1,5 +1,5 @@
 # Meeting Jan 29 2020
-Attn: Christoph Deppisch, Paul Richardson, Rachel McGeever, María Arias de Reyna, Stan Lewis, Tomohisa Igarashi, Zoran Regvart, Luca Burgalozzi
+Attn: Christoph Deppisch, Paul Richardson, Rachel McGeever, María Arias de Reyna, Stan Lewis, Tomohisa Igarashi, Zoran Regvart, Luca Burgazzoli
 
  * Which version of OpenShift/Minishift should we target to? 
 
