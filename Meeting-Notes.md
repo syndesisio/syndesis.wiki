@@ -1,6 +1,6 @@
-## Meeting 8 May 2020
+[Meeting 8 May 2020](08052020Meeting)
 
-[[Meeting_08052020]]
+# Historical Meetings with no individual page
 
 ## Meeting Jan 29 2020
 Attn: Christoph Deppisch, Paul Richardson, Rachel McGeever, María Arias de Reyna, Stan Lewis, Tomohisa Igarashi, Zoran Regvart, Luca Burgazzoli
