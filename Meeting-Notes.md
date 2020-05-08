@@ -1,4 +1,8 @@
-# Meeting Jan 29 2020
+## Meeting 8 May 2020
+
+[[Meeting_08052020]]
+
+## Meeting Jan 29 2020
 Attn: Christoph Deppisch, Paul Richardson, Rachel McGeever, María Arias de Reyna, Stan Lewis, Tomohisa Igarashi, Zoran Regvart, Luca Burgazzoli
 
  * Which version of OpenShift/Minishift should we target to? 
@@ -26,7 +30,7 @@ On Circle CI we are on a FOSS program which is cheap and gives five threads. We 
 
 Low hanging fruit: increment Circle CI threads. Using Red Hat resources may not be good for attracting non-RH developers as they won't have access to everything.
 
-# Meeting Nov 20 - 2019
+## Meeting Nov 20 - 2019
 
 Attn: Barry LaFond, Christoph Deppisch, Kurt Stam, Maria Dominguez, Paul Richardson, Zoran Regvart
 
@@ -56,7 +60,7 @@ Roadmap
     * a. Driven by DV team in collaboration with syndesis (so when DV are ready!)
 
 
-# Meeting Oct 15 - 2019
+## Meeting Oct 15 - 2019
 
 Agenda:
 
